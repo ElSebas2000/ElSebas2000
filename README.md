@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi there, I'm Sebastian Lopez 👋
 
-<!--
-**ElSebas2000/ElSebas2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Engineering student based in Cartagena, Colombia, with a strong foundation in **Software & Web Development** and a growing focus on **Data Mining and Analytics**. I enjoy building clean web interfaces, managing databases, and exploring how data models can solve real-world problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+* **Programming & Web:** Java, JavaScript, HTML5, CSS3, Python (Basic / Data Analysis)
+* **Databases:** SQL & Relational Databases
+* **Data & Analytics:** `pandas`, `scikit-learn`, Google Colab
+* **Tools:** Git, GitHub, VS Code
+
+---
+
+### 📈 Featured Project
+* **[Tech Job Demand Forecasting (2020–2030)](./tech-job-demand-forecasting):** A data mining and Ridge Regression project combining scientific publications (`arXiv`), macroeconomic indicators (`FRED`), and real job market trends (`Indeed Hiring Lab`) to forecast long-term demand across tech roles.
+
+---
+
+### 📫 Let's Connect
+* **Email:** sebastianlopezbaldovino@gmail.com
